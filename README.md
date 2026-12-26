@@ -16,7 +16,7 @@ SU8 是面向开发者的大模型 API 中转服务。一个 Key 就能在 Claud
 ## 快速开始
 
 1. 在 [SU8 官网](https://www.su8.codes/zh)注册账号，选择套餐或充值余额。
-2. 在 magpie 的 **插件 › 发现** 里搜索 `SU8Codes`，安装 `su8.codes`。
+2. 在 magpie 的 **插件 › 发现** 里搜索 `SU8Codes`，安装 `SU8.Codes`。
 3. 打开 **供应商 › 添加供应商 › 来自插件 › SU8.Codes**，登录账号。
 
 登录后，模型会自动出现在 magpie 里，为 Agent 选用即可。
@@ -48,7 +48,7 @@ SU8 is an LLM API gateway for developers. One key lets you use Claude, GPT and C
 ## Quick Start
 
 1. Create an account on the [SU8 website](https://www.su8.codes), then choose a plan or top up your balance.
-2. In magpie, open **Plugins › Discover**, search for `SU8Codes` and install `su8.codes`.
+2. In magpie, open **Plugins › Discover**, search for `SU8Codes` and install `SU8.Codes`.
 3. Open **Providers › Add provider › From plugins › SU8.Codes** and sign in.
 
 Your models then appear in magpie, ready to choose for any agent.

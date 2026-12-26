@@ -1,6 +1,6 @@
 {
   "name": "su8.codes",
-  "version": "0.6.0-beta.0",
+  "version": "0.6.0",
   "description": "SU8 官方插件：在 Claude Code、Codex 等编程 Agent 里使用 SU8 模型。浏览器登录即用，五条线路可选，额度与余额实时可见。Official SU8 Codes provider for magpie.",
   "type": "module",
   "main": "./dist/index.js",
@@ -53,6 +53,10 @@
     "url": "https://su8.codes"
   },
   "homepage": "https://www.su8.codes",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SU8Codes/magpie.git"
+  },
   "bugs": {
     "url": "https://www.su8.codes/console/support"
   },
