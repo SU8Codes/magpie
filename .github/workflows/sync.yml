@@ -4,7 +4,7 @@ name: sync
 # magpie 只在本仓库有新提交时才重新读取，所以每个新版本都要更新一次。
 on:
   schedule:
-    - cron: "23 * * * *"
+    - cron: "47 * * * *"
   workflow_dispatch:
 
 permissions:
