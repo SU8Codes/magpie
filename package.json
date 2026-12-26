@@ -1,0 +1,97 @@
+{
+  "name": "su8.codes",
+  "version": "0.6.0-beta.0",
+  "description": "SU8 官方插件：在 Claude Code、Codex 等编程 Agent 里使用 SU8 模型。浏览器登录即用，五条线路可选，额度与余额实时可见。Official SU8 Codes provider for magpie.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "exports": "./dist/index.js",
+  "files": [
+    "dist/index.js",
+    "dist/image.tool.js",
+    "dist/image.agents.js",
+    "skills/su8-image/SKILL.md",
+    "dist/agy.bridge.js",
+    "dist/agy.mcp-server.mjs",
+    "dist/su8.page.js",
+    "dist/page.service.js",
+    "dist/page/index.html",
+    "dist/page/boot.js",
+    "dist/page/app.html",
+    "dist/page/app.js",
+    "dist/page/style.css",
+    "dist/page/icon.svg",
+    "icon.svg",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build:scripts": "tsc -p tsconfig.scripts.json",
+    "build": "npm run build:scripts && node .build-scripts/build.js",
+    "typecheck": "npm run build && tsc --noEmit -p tsconfig.test.json",
+    "test": "npm run build && tsc -p tsconfig.test.json && node --test .build-test/plugin.test.js .build-test/image-tool.test.js .build-test/image-page.test.js .build-test/page.test.js .build-test/agy-bridge.test.js .build-test/agy-real.e2e.test.js",
+    "test:e2e": "npm run build && node .build-scripts/e2e.js",
+    "check:pr": "npm run build && node .build-scripts/pre-pr-check.js --base origin/main",
+    "prepack": "npm run build"
+  },
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "opencode",
+    "opencode-plugin",
+    "provider",
+    "su8",
+    "su8codes",
+    "su8-codes",
+    "claude-code",
+    "codex",
+    "image-generation"
+  ],
+  "license": "Proprietary",
+  "author": {
+    "name": "SU8.Codes",
+    "url": "https://su8.codes"
+  },
+  "homepage": "https://www.su8.codes",
+  "bugs": {
+    "url": "https://www.su8.codes/console/support"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
+  "engines": {
+    "magpie": ">=0.1.6187",
+    "node": ">=20"
+  },
+  "magpie": {
+    "name": "SU8.Codes",
+    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiBmaWxsPSJub25lIj4KICA8cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExMiIgZmlsbD0iI0ZGRkZGRiIvPgogIDxwYXRoIGQ9Ik0gMTE5LjAgMzk1LjQgQyA0OC4zIDMyNi4wIDQwLjggMjE0LjYgMTAxLjUgMTM2LjMgQyAxNjIuMiA1Ny45IDI3MS45IDM3LjQgMzU2LjggODguNSBDIDQ0MS43IDEzOS43IDQ3NC45IDI0Ni4yIDQzNC4xIDMzNi41IEMgMzkzLjMgNDI2LjggMjkxLjQgNDcyLjMgMTk2LjkgNDQyLjMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBBMEEwQSIgc3Ryb2tlLXdpZHRoPSIyNC44IiBzdHJva2UtbGluZWNhcD0iYnV0dCIvPgogIDxwYXRoIGQ9Ik0gODcuNiAxMDIuNiBIIDEzMi40IFYgMTQ0LjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBBMEEwQSIgc3Ryb2tlLXdpZHRoPSIyNS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICA8cGF0aCBkPSJNIDQyOC4wIDQwMy41IEggMzgzLjAgViAzNjIuNiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMEEwQTBBIiBzdHJva2Utd2lkdGg9IjI1LjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogIDxjaXJjbGUgY3g9IjE1Ny45IiBjeT0iNDE3LjkiIHI9IjI3LjciIGZpbGw9IiM0QTNDRTIiLz4KICA8cGF0aCBkPSJNIDIxNi43IDEzNC44IEwgMzYxLjcgMTM0LjggUSAzNjUuNiAxMzQuOCAzNjMuNSAxMzguNyBMIDMxOC45IDIwMC44IEwgMzA3LjUgMTg4LjMgTCAyMjMuMCAxODguMyBDIDIxMi45IDE4OC4zIDIwNC43IDE5Ni43IDIwNC43IDIwNy4wIEMgMjA0LjcgMjE3LjQgMjEyLjkgMjI1LjggMjIzLjAgMjI1LjggTCAyOTkuMyAyMjUuOCBDIDMzOC4wIDIyNS44IDM2OS4zIDI1OC4yIDM2OS4zIDI5OC4wIEMgMzY5LjMgMzM3LjkgMzM4LjAgMzcwLjIgMjk5LjMgMzcwLjIgTCAxMzkuMiAzNzAuMiBRIDEzNS4xIDM3MC4yIDEzNy4zIDM2NS45IEwgMTg0LjggMjkzLjEgTCAyMDMuMCAzMTYuOCBMIDI5My42IDMxNi44IEMgMzAzLjcgMzE2LjggMzExLjggMzA4LjQgMzExLjggMjk4LjAgQyAzMTEuOCAyODcuNyAzMDMuNyAyNzkuMiAyOTMuNiAyNzkuMiBMIDIxNi43IDI3OS4yIEMgMTc4LjAgMjc5LjIgMTQ2LjYgMjQ2LjkgMTQ2LjYgMjA3LjAgQyAxNDYuNiAxNjcuMiAxNzguMCAxMzQuOCAyMTYuNyAxMzQuOCBaIiBmaWxsPSIjMEEwQTBBIi8+Cjwvc3ZnPgo=",
+    "hooks": "./dist/su8.page.js",
+    "page": {
+      "title": "SU8.Codes",
+      "titles": {
+        "zh": "SU8.Codes",
+        "zh-TW": "SU8.Codes"
+      },
+      "file": "dist/page/index.html",
+      "icon": "dist/page/icon.svg",
+      "service": {
+        "port": 3486,
+        "option": "port"
+      }
+    },
+    "options": {
+      "port": 3486
+    },
+    "summary": {
+      "en": "Use SU8 models in Claude Code, Codex and your other coding agents. Sign in with your browser, choose one of five routes, and see your allowance and balance live. Image generation included.",
+      "zh": "在 Claude Code、Codex 等编程 Agent 里使用 SU8 模型。浏览器登录即用，五条线路可选，额度与余额实时可见，支持生图。",
+      "zh-TW": "在 Claude Code、Codex 等程式設計 Agent 裡使用 SU8 模型。瀏覽器登入即用，五條線路可選，額度與餘額即時可見，支援生圖。"
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "typescript": "^5.9.3"
+  }
+}
