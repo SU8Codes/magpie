@@ -1,6 +1,6 @@
 {
   "name": "su8.codes",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "description": "SU8 官方插件：在 Claude Code、Codex 等编程 Agent 里使用 SU8 模型。浏览器登录即用，五条线路可选，额度与余额实时可见。Official SU8 Codes provider for magpie.",
   "type": "module",
   "main": "./dist/index.js",
@@ -89,9 +89,9 @@
       "port": 3486
     },
     "summary": {
-      "en": "Use SU8 models in Claude Code, Codex and your other coding agents. Sign in with your browser, choose one of five routes, and see your allowance and balance live. Image generation included.",
-      "zh": "在 Claude Code、Codex 等编程 Agent 里使用 SU8 模型。浏览器登录即用，五条线路可选，额度与余额实时可见，支持生图。",
-      "zh-TW": "在 Claude Code、Codex 等程式設計 Agent 裡使用 SU8 模型。瀏覽器登入即用，五條線路可選，額度與餘額即時可見，支援生圖。"
+      "en": "Official SU8 plugin: use SU8 models in Claude Code, Codex and your other coding agents. Sign in with your browser, choose one of five routes, and see your allowance and balance live. Image generation included.",
+      "zh": "SU8 官方插件：在 Claude Code、Codex 等编程 Agent 里使用 SU8 模型。浏览器登录即用，五条线路可选，额度与余额实时可见，支持生图。",
+      "zh-TW": "SU8 官方外掛：在 Claude Code、Codex 等程式設計 Agent 裡使用 SU8 模型。瀏覽器登入即用，五條線路可選，額度與餘額即時可見，支援生圖。"
     }
   },
   "devDependencies": {
